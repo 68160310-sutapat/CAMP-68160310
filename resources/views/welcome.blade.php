@@ -11,15 +11,16 @@
     <h2>Sutapat Intachote</h2>
 
     <p>My Hobby</p>
+    <hr>
     <ul>
         <li>sleep</li>
         <li>Read novel</li>
         <li>play game</li>
     </ul>
     <p>My Skill</p>
+    <hr>
     <ul>
-        <li>HTML</li>
-        <li>JavaScript</li>
+        <li>ไม่มีค่ะ</li>
     </ul>
 </body>
 </html>
