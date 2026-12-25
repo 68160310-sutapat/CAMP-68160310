@@ -112,7 +112,7 @@
         <label for="birthdate">Birth Date: </label>
         <label for="age" style="padding-left: 250px">Age:</label>
         <br>
-        <input type="datetime-local" id="birthdate" name="birthdate">&emsp;
+        <input type="datetime-local" id="birthdate" name="birthdate" style="color: #868686">&emsp;
         <input type="number" id="age" name="age" placeholder="Age">
         <br><br>
         <label for="username">Username:</label>
