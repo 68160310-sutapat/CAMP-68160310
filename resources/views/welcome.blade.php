@@ -18,7 +18,7 @@
       font-family: system-ui, -apple-system, "Noto Sans Thai", sans-serif;
       background: radial-gradient(circle at top right, #1b2852, var(--bg) 55%);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.62;
       min-height: 100vh;
     }
     .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
@@ -33,7 +33,7 @@
     nav a:hover { color: var(--text); }
     .hero {
       padding: 72px 0 56px;
-      display: grid; gap: 20px; max-width: 720px;
+      display: grid; gap: 20px; max-width: 1080px;
     }
     .badge {
       display: inline-block; width: fit-content; padding: 6px 14px;
@@ -71,32 +71,44 @@
     }
     .card h3 { margin-bottom: 8px; font-size: 1.1rem; }
     .card p { color: var(--muted); font-size: 0.95rem; }
+    input, select, textarea {
+      width: 300px;
+      padding: 5px 5px;
+      font-size: 0.95rem;
+      font-family: inherit;
+      color: var(--text);
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      outline: none;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
   </style>
 </head>
 <body>
-  <div class="container">
+<div class="container">
     <section class="hero">
-      <h1><span>My Profile</span></h1>
-    </section>
-
-    <section id="features" class="grid">
-      <article class="card">
-        <h3>ข้อมูลส่วนตัว</h3>
-        <p>ชื่อ สุตาภัทร อินทโชติ<br>ชือเล่น มิว<br>อายุ 20 ปี<br>วันเกิด 24 ตุลาคม 2006</p>
-      </article>
-      <article class="card">
-        <h3>งานอดิเรก</h3>
-        <p>เล่นเกม<br>อ่านหนังสือ<br>ฟังเพลง</p>
-      </article>
-      <article class="card">
-        <h3>ช่องทางการติดต่อ</h3>
-        <p>E-mail: sutapati460@gmail.com<br>Tel: 063-415-9461<br>IG: miw_sutapat</p>
-      </article>
-    </section>
-    {{-- <div class="actions">
-        <a class="btn btn-primary" href="#contact">........</a>
-        <a class="btn btn-ghost" href="#features">เพิ่มเติม</a>
-      </div> --}}
-  </div>
+        <h1><span>My Form</span></h1>
+    <form>
+        <label for="fname">First name:</label>
+        <label for="lname"style="padding-left: 240px">Last name:</label><br>
+        <input type="text" id="fname" name="fname">&emsp;
+        <input type="text" id="lname" name="lname"><br>
+        <label for="username">Username:</label>
+        <br>
+        <input type="text" style="width: 620px" id="username" name="username">
+        <br>
+        <label for="pass">Password:</label>
+        <br>
+        <input type="password" id="pass" name="password">
+        <br>
+        <input type="radio" id="html" name="fav_language" value="HTML" style="width: 20px">
+        <label for="html">HTML</label><br>
+        <input type="radio" id="css" name="fav_language" value="CSS">
+        <label for="css">CSS</label><br>
+        <input type="radio" id="javascript" name="fav_language" value="JavaScript">
+        <label for="javascript">JavaScript</label>
+    </form>
+</div>
 </body>
 </html>
