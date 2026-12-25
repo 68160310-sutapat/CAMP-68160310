@@ -75,23 +75,14 @@
 </head>
 <body>
   <div class="container">
-    <header>
-      <div class="logo">My Profile</div>
-    </header>
-
     <section class="hero">
       <h1><span>My Profile</span></h1>
-      <p>โครงสร้างสะอาด อ่านง่ายทั้งบนมือถือและเดสก์ท็อป เหมาะสำหรับหน้าเปิดตัวสินค้า พอร์ตโฟลิโอ หรือทดลองจัดเลย์เอาต์</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="#contact">เริ่มต้นใช้งาน</a>
-        <a class="btn btn-ghost" href="#features">ดูรายละเอียด</a>
-      </div>
     </section>
 
     <section id="features" class="grid">
       <article class="card">
-        <h3>โหลดไว ไม่พึ่งไลบรารีหนัก</h3>
-        <p>ใช้ CSS Variables และ Grid มาตรฐาน ปรับสีหรือระยะห่างได้ทันที</p>
+        <h3>ข้อมูลส่วนตัว</h3>
+        <p>ชื่อ สุตาภัทร อินทโชติ<br>ชือเล่น มิว<br>อายุ 25 ปี</p>
       </article>
       <article class="card">
         <h3>รองรับทุกหน้าจอ</h3>
