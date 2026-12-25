@@ -82,17 +82,21 @@
     <section id="features" class="grid">
       <article class="card">
         <h3>ข้อมูลส่วนตัว</h3>
-        <p>ชื่อ สุตาภัทร อินทโชติ<br>ชือเล่น มิว<br>อายุ 25 ปี</p>
+        <p>ชื่อ สุตาภัทร อินทโชติ<br>ชือเล่น มิว<br>อายุ 20 ปี<br>วันเกิด 24 ตุลาคม 2006</p>
       </article>
       <article class="card">
-        <h3>รองรับทุกหน้าจอ</h3>
-        <p>คอลัมน์ปรับจำนวนอัตโนมัติตามความกว้างจอโดยไม่ต้องเขียน Media Query ซ้ำ</p>
+        <h3>งานอดิเรก</h3>
+        <p>เล่นเกม<br>อ่านหนังสือ<br>ฟังเพลง</p>
       </article>
       <article class="card">
-        <h3>ต่อยอดง่าย</h3>
-        <p>แยกส่วน Header, Hero และ Cards ชัดเจน พร้อมเพิ่มฟอร์มหรือ JS ได้สะดวก</p>
+        <h3>ช่องทางการติดต่อ</h3>
+        <p>E-mail: sutapati460@gmail.com<br>Tel: 063-415-9461<br>IG: miw_sutapat</p>
       </article>
     </section>
+    {{-- <div class="actions">
+        <a class="btn btn-primary" href="#contact">........</a>
+        <a class="btn btn-ghost" href="#features">เพิ่มเติม</a>
+      </div> --}}
   </div>
 </body>
 </html>
